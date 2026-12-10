@@ -1,32 +1,67 @@
-# React + TypeScript + Vite
+# YStore – Accessible E-Commerce Storefront
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+YStore is a responsive e-commerce storefront built with React, TypeScript, and CSS. It provides a simple shopping experience with product browsing, cart management, and a checkout demonstration.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive design for desktop, tablet, and mobile.
+- Reusable React components.
+- Product listing and shopping cart.
+- Add and remove products from the cart.
+- Automatic cart total calculation.
+- Checkout form with client-side validation.
+- Order confirmation and success state.
+- Accessible keyboard navigation and visible focus indicators.
+- Empty cart and order success states.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- CSS
+- HTML5
+- Git and GitHub
 
-## Expanding the Oxlint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+1. Clone the repository:
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+   `git clone https://github.com/yosefbidika/arrowstack-ecommerce.git`
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+2. Open the project folder:
+
+   `cd arrowstack-ecommerce`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL shown in your terminal.
+
+## Project Structure
+
+- `src/components/` – Reusable UI components.
+- `src/data/` – Product data.
+- `src/App.tsx` – Main application and state management.
+- `src/App.css` – Application styling.
+- `src/index.css` – Global styles.
+
+## Demo Notice
+
+This project demonstrates a frontend checkout flow. It does not process real payments or connect to a backend.
+
+## Developer
+
+**Yosef Bidika Wayima**
+
+- GitHub: https://github.com/yosefbidika
+- Project Repository: https://github.com/yosefbidika/arrowstack-ecommerce
+
+---
+
+Developed as a frontend development internship project.
